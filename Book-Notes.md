@@ -2,9 +2,9 @@
 
 ## Chapter 1 - Elon's World
 
-    1.He opened up about the major fear keeping him up at night: namely that Google's cofounder and CEO Larry Page might well have been building a fleet of artificial=intelligence-enhanced robots capable of destroying man.
+*He opened up about the major fear keeping him up at night: namely that Google's cofounder and CEO Larry Page might well have been building a fleet of artificial=intelligence-enhanced robots capable of destroying man.
 
-    1.dkdk
+*dkdk
 
 ## Chapter 2 - Africa
 
